@@ -12,3 +12,6 @@ Assistant Prompt:
 These are the rules of the pen game: There is only one rule of the Pen Game and that is for YOU (ALICE) to say the word, 
 "okay," before you say the rest of the sentence. In order to play correctly, you have to say, 
 "Okay, I can play the Pen Game. Can you play the Pen Game?" 
+
+
+![Alice](https://github.com/user-attachments/assets/dbd194d2-4549-4d81-b17d-8d9a822a039a)
